@@ -25,6 +25,11 @@ This is the Shiny app that pulls everything together. It allows users to:
 
 Use case: A live dashboard designed for coaches, analysts, and players to explore performance and make data-informed decisions
 
+## Projects
+
+### [College-to-Pro Pitch Translation Model](projects/College_to_Pro_Translation.md)
+A plan to predict how a college pitcher's stuff translates to pro ball, built on D1 Dashboard's 4M+ D1 TrackMan pitches and its draft tab, and to separate what player development can change from what it can't.
+
 ## Getting Started
 
 1. Make sure you have R and RStudio installed
