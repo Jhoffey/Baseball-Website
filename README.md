@@ -1,3 +1,5 @@
+> **Note:** This is the earlier GCU tool. The current site is the D1 Dashboard: https://d1dashboard.duckdns.org (repo: https://github.com/Jhoffey/D1-Dashboard).
+
 # GCU Baseball Analytics – TrackMan Tools
 
 This repo includes a set of R scripts and a Shiny app I built to help analyze TrackMan data for GCU Baseball. 
